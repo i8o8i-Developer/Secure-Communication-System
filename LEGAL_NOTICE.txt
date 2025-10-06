@@ -1,0 +1,73 @@
+i8o8i Secure Communications System
+© 2025 i8o8i Technologies & Durgaai Solutions. All Rights Reserved.
+
+This i8o8i System Is Intended Exclusively For Authorized Personnel Only. All Interactions,  
+Communications, Voice Calls, Messages, And Data Transmissions Through This System  
+May Be Continuously Monitored, Recorded, Logged, And Analyzed For Security, Audit,  
+Compliance, And Operational Purposes.
+
+Unauthorized Access, Modification, Reverse Engineering, Distribution, Or Use Of This i8o8i System  
+Is Strictly Prohibited And May Result In Criminal Prosecution, Civil Liability, And Financial  
+Penalties Under Applicable International, Federal, State, And Local Laws.
+
+By Accessing Or Using This i8o8i System, You Explicitly Agree To The Following Binding Terms:
+
+- You Are Properly Authorized By i8o8i Technologies, Durgaai Solutions, Or An Affiliated Organization
+- You Acknowledge That All Voice Calls, Messages, Metadata, And Communication Data May Be Permanently Logged
+- You Accept That System Access And Usage Privileges May Be Suspended Or Terminated Immediately Without Prior Notice
+- You Will Not Attempt To Reverse Engineer, Decompile, Clone, Distribute, Or Redistribute Any Component Of This i8o8i System
+- You Will Strictly Follow All Internal Security Guidelines, Usage Policies, And Compliance Requirements
+- You Consent To Background Security Monitoring And Behavioral Analysis Of Your System Activities
+- You Agree To Immediately Report Any Security Incidents, Vulnerabilities, Or Suspicious Activities
+
+All Communication Data, Call Records, And System Logs May Be Subject To Lawful Interception,  
+Legal Discovery, And Forensic Analysis By Authorized Parties, Law Enforcement Agencies,  
+And Regulatory Bodies As Required By Applicable Laws And Court Orders.
+
+i8o8i Technologies And Durgaai Solutions Reserve The Right To Immediately Report Any  
+Suspicious, Unauthorized, Or Potentially Illegal Activities To Relevant Local, State,  
+Federal, And International Authorities.
+
+This i8o8i System Permanently Stores And Archives Call Detail Records, Voicemail Recordings,  
+Message Content And Metadata, Authentication Logs, Network Traffic Patterns, And User  
+Activity Data For Security, Compliance, Legal, And Operational Monitoring Purposes.
+
+All Rights, Intellectual Property, Patents, Trademarks, Copyrights, Trade Secrets,  
+And Proprietary Branding Elements Associated With The i8o8i Secure Communications  
+System Are The Exclusive Property Of i8o8i Technologies And Durgaai Solutions.
+
+### Legal Jurisdiction And Governing Law
+
+This i8o8i System Is Developed, Maintained, And Operated Under The Laws Of The Republic Of India.  
+Any Legal Disputes, Contractual Disagreements, Or Liability Claims Shall Be Exclusively  
+Settled Under The Jurisdiction Of Uttar Pradesh Courts, India, In Accordance With  
+Indian Information Technology Laws, Cyber Security Regulations, And International  
+Telecommunications Standards.
+
+### Trademark And Intellectual Property Rights
+
+"i8o8i", "i8o8i Technologies", "i8o8i Secure Communications System", And "Durgaai Solutions"  
+Are Registered Trademarks And Service Marks Of i8o8i Technologies And Durgaai Solutions.  
+All Associated Logos, Product Names, And Technical Documentation Are Protected By  
+Copyright And International Intellectual Property Treaties.
+
+### Official Contact Information
+
+**Legal And Compliance Inquiries**: legal@i8o8i.com
+**Security Reports And Critical Incidents**: security@i8o8i.com
+**Technical Support And Documentation**: support@i8o8i.com
+**Business And Partnership Inquiries**: business@i8o8i.com
+**Primary Website**: https://i8o8i.com/legal
+**Backup Website**: https://durgaaisolutions.com/legal
+**Physical Address**: [To Be Updated With Actual Business Address]
+
+### Data Protection And Privacy Notice
+
+This i8o8i System Processes Personal Data In Accordance With The Information Technology  
+(Reasonable Security Practices And Procedures And Sensitive Personal Data Or Information)  
+Rules, 2011, And Other Applicable Indian Data Protection Regulations. Users Have The  
+Right To Request Information About Data Collection, Processing, And Retention Practices.
+
+---
+
+**Document Version**: 2.1.0 | **Last Updated**: October 6, 2025 | **Classification**: Legal - Confidential

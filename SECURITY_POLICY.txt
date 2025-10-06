@@ -1,0 +1,84 @@
+# Security Policy – i8o8i Secure Communications System
+
+## 🔐 Reporting Vulnerabilities
+
+If You Discover A Vulnerability In This i8o8i System, Please Report It Immediately To:
+
+- **Primary Email**: security@i8o8i.com
+- **Backup Email**: security@durgaaisolutions.com
+- **Emergency Contact**: +91-XXXX-XXX-XXX (24/7 Security Hotline)
+
+Do Not Disclose Publicly Without Prior Coordination With The i8o8i Security Team.
+
+## ✅ Recommended Usage Guidelines For i8o8i
+
+- Use Only On Secured, Private Networks (E.G., Isolated LANs, VPN Tunnels, Or Air-Gapped Systems)
+- Never Expose SIP Ports (5060/UDP) Or RTP Ports (10000–20000/UDP) To The Public Internet
+- Implement Strong, Complex Passwords For All i8o8i SIP Users (Minimum 12 Characters)
+- Change All Default Passwords Immediately After Initial i8o8i Setup
+- Enable And Configure Advanced Firewall Rules (UFW, IPTables, Or PfSense) To Restrict Network Access
+- Deploy Fail2Ban With Custom Rules To Block Repeated Authentication Failures
+- Maintain Current Operating System And Asterisk Updates Through Automated Patching
+- Continuously Monitor Asterisk Security Logs (`/var/log/asterisk/security`, `/var/log/asterisk/full`)
+- Implement Separate Contexts For Internal Agents, External Contacts, And Administrative Users
+- Disable All Unused Asterisk Modules To Minimize The Attack Surface
+- Ensure Only Pre-Authorized And Verified Endpoints Can Register With The i8o8i PBX
+- Enable SIP TLS Encryption And SRTP For All Voice Communications
+- Implement Certificate-Based Authentication Where Possible  
+
+## ⚠️ Physical & Network Security For i8o8i
+
+- Deploy i8o8i System Only On Dedicated, Secured Hardware Infrastructure
+- Disable Root SSH Access And Implement Multi-Factor Authentication For All Administrative Access
+- Configure Automatic Time-Based Account Lockouts After Multiple Failed SIP Login Attempts
+- Prohibit Use Of Weak Protocols Or Deprecated Codecs (GSM, G.729 Without Proper Licensing)
+- Implement Network Segmentation To Isolate i8o8i Traffic From Other Systems
+- Deploy Intrusion Detection Systems (IDS) To Monitor Network Traffic Patterns
+- Establish Encrypted Backup Procedures For All i8o8i Configuration And Call Data  
+
+## ❌ Unauthorized Use Restrictions
+
+The i8o8i System Is Explicitly Not Designed Or Approved For:
+
+- Emergency Services, Life-Safety Communications, Or Critical Infrastructure Operations
+- Public-Facing Commercial VoIP Services Or Carrier-Grade Telecommunications
+- Regulatory Compliance Environments (HIPAA, GDPR, PCI-DSS, SOX, FISMA)
+- Processing, Storing, Or Transmitting Classified Government Information
+- Integration With Untrusted Third-Party VoIP Gateways, SIP Trunks, Or External Carriers
+- High-Availability Production Environments Without Proper Redundancy And Disaster Recovery
+- Financial Services Communications Or Trading Floor Applications  
+
+## 📄 Policy Enforcement And Compliance
+
+Violations Of These i8o8i Security Guidelines May Result In:
+- Immediate Revocation Of System Access Privileges
+- Mandatory Security Incident Response And Breach Notifications
+- Legal Action Under Applicable Computer Fraud And Data Protection Laws
+- Termination Of Service Agreements And Support Contracts
+
+For Commercial Deployments Or Government Contracts, Organizations Must:
+- Conduct Independent Third-Party Security Assessments Before Production Use
+- Implement Comprehensive Audit Logging And Monitoring Procedures
+- Establish Incident Response Plans Specific To i8o8i System Vulnerabilities
+- Obtain Written Security Approval From Appropriate Governance Bodies
+
+## 📬 i8o8i Security Contact Information
+
+**Security Team**: security@i8o8i.com
+**Technical Support**: support@i8o8i.com
+**Legal Compliance**: legal@i8o8i.com
+**Emergency Hotline**: +91-XXXX-XXX-XXX (Available 24/7)
+**Official Website**: https://i8o8i.com/security
+**PGP Public Key**: Available At https://i8o8i.com/pgp-keys/security-team.asc
+
+## 📋 Security Policy Version Information
+
+- **Document Version**: 2.1.0
+- **Last Updated**: October 6, 2025
+- **Next Review Date**: January 6, 2026
+- **Approved By**: i8o8i Security Committee
+- **Classification**: Internal Use - Security Sensitive
+
+---
+
+*This Security Policy Is Subject To Change Without Prior Notice. Users Are Responsible For Reviewing The Latest Version At https://i8o8i.com/security-policy*
