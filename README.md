@@ -1,11 +1,9 @@
-# 🛡️ i8o8i Secure Communications System
+# i8o8i Secure Communications System 💚
 **Enterprise-Grade Encrypted Communication Platform**
 
-## 📞 i8o8i Agent Command Referencens System Is A Military-Grade, Purpose-Built Communication Platform Designed For High-Security Operations, Field Agents, Intelligence Teams, And Command Centers. This Advanced System Features End-To-End Encrypted Voice Communications, Secure Real-Time Messaging, Mission-Critical Conferencing, Self-Destructing Message Capabilities, And A Hardened SIP Infrastructure — All Built On Top Of A Fortified Asterisk PBX Core.
+📞 i8o8i Agent Command Reference System Is A Military-Grade, Purpose-Built Communication Platform Designed For High-Security Operations, Field Agents, Intelligence Teams, And Command Centers. This Advanced System Features End-To-End Encrypted Voice Communications, Secure Real-Time Messaging, Mission-Critical Conferencing, Self-Destructing Message Capabilities, And A Hardened SIP Infrastructure — All Built On Top Of A Fortified Asterisk PBX Core.
 
----
-
-## 🚀 Advanced Features Overview
+## 🥬 Advanced Features Overview
 
 ### 🔐 Security & Encryption
 - **Military-Grade Voice Encryption** (SRTP + TLS 1.3)
@@ -99,9 +97,9 @@
 
 ---
 
-## � Comprehensive Setup Guide
+## 📋 Comprehensive Setup Guide
 
-### 1. �️ Infrastructure Preparation
+### 1. 🏗️ Infrastructure Preparation
 **Complete System Configuration**: [Complete_System_Configuration.md](Complete_System_Configuration.md)
 This Comprehensive Guide Includes:
 - Ubuntu Server 22.04 LTS Installation And Hardening
@@ -109,7 +107,7 @@ This Comprehensive Guide Includes:
 - System Security Configuration And Network Hardening
 - User Account Setup And Permission Management
 
-### 2. � i8o8i Core Installation
+### 2. 🔧 i8o8i Core Installation
 **Asterisk Installation & Configuration**:
 - Automated Asterisk 22.x LTS Compilation With Security Modules
 - i8o8i-Specific PJSIP Endpoint Configuration
@@ -118,7 +116,7 @@ This Comprehensive Guide Includes:
 - Voicemail System Configuration With Security Features
 - Conference Bridge Setup With Access Control
 
-### 3. �️ Security Implementation
+### 3. 🔒 Security Implementation
 **Multi-Layer Security Architecture**:
 - **Network Security**: UFW Firewall Configuration, Fail2Ban Intrusion Prevention
 - **Application Security**: TLS/SRTP Encryption, Certificate Management
@@ -144,7 +142,7 @@ Review The Complete [Security Policy](SECURITY_POLICY.txt) For Detailed Hardenin
 
 ---
 
-## � i8o8i Agent Command Reference
+## 📖 i8o8i Agent Command Reference
 
 ### 👥 User Accounts & Access Levels
 
@@ -183,38 +181,138 @@ Review The Complete [Security Policy](SECURITY_POLICY.txt) For Detailed Hardenin
 
 #### Voice Communication Verification
 ```
-i8o8i Agent Alpha → Encrypted Channel → i8o8i Agent Beta
-┌─────────────────────┐
-│ ✅ TLS 1.3 Handshake│
-│ ✅ SRTP Encryption  │ 
-│ ✅ Audio Quality    │
-│ ✅ Call Detail Logs │
-│ ✅ Security Audit   │
-└─────────────────────┘
+        ╔════════════════════════════════════════════════════════════════╗
+        ║          i8o8i SECURE VOICE COMMUNICATION FLOW                ║
+        ╚════════════════════════════════════════════════════════════════╝
+
+    ┌─────────────────────┐                    ┌─────────────────────┐
+    │  Agent Alpha        │                    │  Agent Beta         │
+    │  Extension: 10765432│                    │  Extension: 24567890│
+    │  Status: ONLINE     │                    │  Status: ONLINE     │
+    └──────────┬──────────┘                    └──────────┬──────────┘
+               │                                          │
+               │           ENCRYPTED SIP INVITE          │
+               ├─────────────────────────────────────────>│
+               │        [TLS 1.3 | Auth: DIGEST]         │
+               │                                          │
+               │            100 TRYING (Server)          │
+               │<─────────────────────────────────────────┤
+               │                                          │
+               │             180 RINGING                 │
+               │<─────────────────────────────────────────┤
+               │                                          │
+               │          User Accepts Call              │
+               │                                          │
+               │   200 OK (SDP + SRTP Parameters)        │
+               │<─────────────────────────────────────────┤
+               │                                          │
+               │         ACK (Confirm Receipt)           │
+               ├─────────────────────────────────────────>│
+               │                                          │
+               ╔══════════════════════════════════════════╗
+               ║   ENCRYPTED VOICE STREAM (SRTP/AES-256)   ║
+               ║        ◄─────────────────────────────►   ║
+               ║  [Real-Time Audio | Voice Activity Det.]  ║
+               ╚══════════════════════════════════════════╝
+               │                                          │
+               │  ✅ TLS 1.3 Handshake Verified           │
+               │  ✅ SRTP Encryption Active              │
+               │  ✅ Audio Quality: EXCELLENT             │
+               │  ✅ Call Detail Record Created           │
+               │  ✅ Security Audit Log Updated           │
+               │                                          │
 ```
 
 #### Secure Messaging Validation
 ```
-Agent → i8o8i Message Router → Target Agent
-┌──────────────────────────┐
-│ ✅ Message Encryption    │
-│ ✅ Delivery Confirmation │
-│ ✅ Audit Trail Creation  │
-│ ✅ Context Routing       │
-│ ✅ Security Compliance   │
-└──────────────────────────┘
+        ╔════════════════════════════════════════════════════════════════╗
+        ║         i8o8i SECURE MESSAGE DELIVERY FLOW                    ║
+        ╚════════════════════════════════════════════════════════════════╝
+
+    ┌─────────────────┐         ┌──────────────────────┐        ┌─────────────────┐
+    │ Sender Agent    │         │  i8o8i Message      │        │ Recipient Agent │
+    │ (Agent Alpha)   │         │  Router & Security  │        │ (Agent Beta)    │
+    │                 │         │  Enforcement        │        │                 │
+    └────────┬────────┘         └──────────┬──────────┘        └────────┬────────┘
+             │                             │                            │
+             │  MESSAGE (Encrypted)        │                            │
+             │  + Authentication Token     │                            │
+             ├────────────────────────────>│                            │
+             │   [AES-256 | HMAC-SHA256]   │                            │
+             │                             │                            │
+             │                     ✓ Validate Sender                    │
+             │                     ✓ Decrypt Header                     │
+             │                     ✓ Verify Signature                   │
+             │                             │                            │
+             │        202 Accepted         │                            │
+             │<────────────────────────────┤                            │
+             │   (Message Queued)          │                            │
+             │                             │                            │
+             │                             │  MESSAGE (Re-Encrypted)   │
+             │                             ├───────────────────────────>│
+             │                             │  [E2E Encryption + Auth]   │
+             │                             │                            │
+             │                             │     ✓ Decrypt Message      │
+             │                             │     ✓ Verify Authenticity  │
+             │                             │     ✓ Update User Display   │
+             │                             │                            │
+             │                             │  200 OK (Delivery Confirmed)
+             │                             │<───────────────────────────┤
+             │                             │                            │
+             │  ✅ Message Encrypted       │                            │
+             │  ✅ Delivery Confirmed      │                            │
+             │  ✅ Audit Trail Created     │                            │
+             │  ✅ Context Routed          │                            │
+             │  ✅ Security Compliance OK  │                            │
+             │                             │                            │
 ```
 
 #### Conference System Testing
 ```
-Multiple Agents → Secure Conference Bridge → Encrypted Group Communication
-┌─────────────────────────────┐
-│ ✅ PIN Authentication       │
-│ ✅ Participant Management   │
-│ ✅ Recording Capabilities   │
-│ ✅ Emergency Override       │
-│ ✅ Session Security Logs    │
-└─────────────────────────────┘
+        ╔════════════════════════════════════════════════════════════════╗
+        ║      i8o8i SECURE CONFERENCE BRIDGE INITIALIZATION            ║
+        ╚════════════════════════════════════════════════════════════════╝
+
+                          CONFERENCE: 80085000
+                             PIN: 4721 ✓
+                    Status: ACTIVE | Security: ENFORCED
+
+        ┌──────────────────┐    ┌──────────────────┐    ┌──────────────────┐
+        │  Agent Alpha     │    │  Agent Beta      │    │  Command Center  │
+        │  Ext: 10765432   │    │  Ext: 24567890   │    │  Ext: 99887766   │
+        │  Role: Field Ops │    │  Role: Field Ops │    │  Role: Authority │
+        │  Status: ACTIVE  │    │  Status: ACTIVE  │    │  Status: ACTIVE  │
+        └────────┬─────────┘    └────────┬─────────┘    └────────┬─────────┘
+                 │                       │                       │
+                 │       TLS/SRTP        │       TLS/SRTP        │
+                 │     (Encrypted)       │     (Encrypted)       │
+                 └───────────┬───────────┴───────────┬───────────┘
+                             │                       │
+                    ┌────────▼──────────────────────▼────────┐
+                    │                                        │
+                    │  🔐 SECURE CONFERENCE BRIDGE           │
+                    │  ┌──────────────────────────────────┐  │
+                    │  │ Audio Mixing & Encryption Engine │  │
+                    │  │ • Real-Time Audio Processing     │  │
+                    │  │ • SRTP Decryption/Encryption     │  │
+                    │  │ • Participant Monitoring         │  │
+                    │  │ • Recording (Encrypted)          │  │
+                    │  │ • Access Control & Auth          │  │
+                    │  └──────────────────────────────────┘  │
+                    │                                        │
+                    └────────┬───────────────────────────────┘
+                             │
+                ┌────────────┼────────────┐
+                ▼            ▼            ▼
+            [Agent 1]   [Agent 2]   [Authority]
+            Encrypted   Encrypted    Encrypted
+            Monitoring  Monitoring   Full Access
+
+        ✅ PIN Authentication: VERIFIED
+        ✅ Participant Management: 3 Active
+        ✅ Recording Capabilities: ENABLED
+        ✅ Emergency Override: AVAILABLE
+        ✅ Session Security Logs: RECORDING
 ```
 
 ### 🔍 Security Validation Checklist
